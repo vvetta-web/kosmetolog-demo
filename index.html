@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{имя}} · косметолог: запись на ближайшие дни</title>
+<meta name="description" content="Косметолог {{имя}} в {{город}}: чистка, пилинги и уход за кожей лица. Цена названа до записи и не меняется. Окно на этой неделе, заявки в Telegram.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="{{имя}} · косметолог">
+<meta property="og:title" content="Косметолог в {{город}}: цена названа до записи">
+<meta property="og:description" content="Чистка, пилинги и уход за кожей лица. Окно на этой неделе, цена по прайсу – та же при оплате.">
+<meta property="og:url" content="{{адрес сайта}}">
+<meta property="og:image" content="{{адрес сайта}}/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high" media="(min-width: 861px)">
+<link rel="preload" as="image" href="assets/hero-m.webp" fetchpriority="high" media="(max-width: 860px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%275%27 width=%2720%27 height=%2714%27 rx=%274%27 fill=%27%232b2a31%27/%3E%3Crect x=%2714%27 y=%2719%27 width=%274%27 height=%276%27 fill=%27%232b2a31%27/%3E%3Crect x=%278%27 y=%2725%27 width=%2716%27 height=%273%27 rx=%271.5%27 fill=%27%232b2a31%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"{{имя}} · косметолог","description":"Косметолог: чистка, пилинги и уход за кожей лица. Цена названа до записи, окно на этой неделе.","url":"{{адрес сайта}}","image":"{{адрес сайта}}/assets/og.jpg","telephone":"{{телефон}}","openingHours":"{{часы}}","address":{"@type":"PostalAddress","streetAddress":"{{адрес}}","addressLocality":"{{город}}","addressCountry":"RU"},"priceRange":"от {{цена}} ₽"}
+</script>
+<style>
+  /* ---- тема: шесть цветов, два шрифта --------------------------------- */
+  .v-page {
+    --v-canvas: #f4efe6; --v-surface: #fbf8f2;
+    --v-ink: #23222a; --v-ink-soft: #625d66;
+    --v-accent: #2b2a31; --v-accent-ink: #f6f1e8;
+    --v-font-display: "Unbounded", "Arial Black", system-ui, sans-serif;
+    --v-font-text: "Golos Text", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 70 60 45;
+    --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .08), 0 8px 22px rgb(var(--v-shadow-color) / .10);
+    --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .10), 0 22px 54px rgb(var(--v-shadow-color) / .16);
+    --v-radius: 12px;
+    --v-display-weight: 600;
+    --v-track-tight: -0.02em;
+    --v-t-xs: clamp(0.8125rem, 0.79rem + 0.15vw, 0.85rem);
+    --v-t-sm: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+    --v-canvas-85: color-mix(in oklab, var(--v-canvas) 85%, transparent);
+    --v-canvas-60: color-mix(in oklab, var(--v-canvas) 60%, transparent);
+    --v-accent-10: color-mix(in oklab, var(--v-accent) 10%, transparent);
+    --hero-ink: var(--v-ink);
+    --hero-wash: var(--v-canvas-60);
+    --hero-pill: var(--v-canvas-85);
+    --hero-card: var(--v-surface);
+    --hero-hair: var(--v-hair-strong);
+  }
+  html, body { background: #f4efe6; }
+  .v-page .v-display { line-height: 1.04; }
+  .v-page .v-lede { font-weight: 400; }
+  .v-page .v-label { font-weight: 500; }
+  .v-page .v-btn { font-size: var(--v-t-base); font-weight: 600; }
+  @media (max-width: 860px) {
+    .hero__tel, .shift__win span, .shift__win em, .clock { font-size: .95rem; }
+    .v-page .v-label { font-size: .9375rem; }
+  }
+
+  /* ---- шапка ------------------------------------------------------------ */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
+    padding: var(--v-3) var(--v-gutter); gap: var(--v-4);
+    background: linear-gradient(to bottom, var(--v-canvas-85), transparent);
+    transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out); }
+  .bar.is-scrolled { background: var(--v-canvas-85); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-base); letter-spacing: -.01em; text-decoration: none;
+    display: inline-flex; align-items: center; gap: .55em; min-height: 44px; white-space: nowrap; }
+  .bar__mark i { width: 1em; height: .9em; display: inline-block; position: relative; }
+  .bar__mark i::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 55%; border-radius: .22em; background: var(--v-accent); }
+  .bar__mark i::after { content: ""; position: absolute; left: 50%; bottom: 0; width: .16em; height: 45%; margin-left: -.08em; background: var(--v-accent); }
+  .bar__right { display: flex; align-items: center; gap: var(--v-4); }
+  .bar__tel { text-decoration: none; font-weight: 600; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
+  @media (max-width: 700px) {
+    .bar__tel { display: none; }
+    .bar .v-btn { padding: 0 1em; min-height: 44px; font-size: .95rem; }
+    .bar__right { gap: var(--v-2); }
+  }
+  @media (max-width: 860px) { .bar.is-scrolled { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); } }
+
+  /* ---- плашка «демо для заказчика» (только для показа, в Тильду не переносится) ---- */
+  .demo-for { display: inline-flex; align-items: center; gap: .6em; margin-bottom: var(--v-4); padding: .5em .9em;
+    border-radius: 999px; background: var(--v-surface); box-shadow: 0 0 0 1px var(--v-hair), var(--v-e1);
+    font-size: var(--v-t-xs); color: var(--v-ink-soft); max-width: 100%; }
+  .demo-for img { width: 1.6em; height: 1.6em; border-radius: 50%; object-fit: cover; flex: none; }
+  .demo-for b { color: var(--v-ink); font-weight: 600; }
+
+  /* ---- акт 1 · hero и «смена»: кабинет косметолога проходит день ----------- */
+  .hero__photo { position: absolute; inset: 0; overflow: hidden; --hx: 35%; --hy: 50%; }
+  .hero__stack img { position: absolute; max-width: none; left: 0; top: -4%; width: 100%; height: 108%; object-fit: cover; object-position: var(--hx) var(--hy); }
+  .hero__light { position: absolute; inset: 0; z-index: 1; pointer-events: none; mix-blend-mode: multiply; }
+  .hero__light--morning { background: linear-gradient(100deg, rgb(178 196 216 / .62) 0%, rgb(178 196 216 / .3) 40%, rgb(178 196 216 / .08) 70%, transparent 100%);
+    opacity: calc(1 - clamp(0, var(--v-p, 0) / .3, 1)); }
+  .hero__light--eve { background: linear-gradient(262deg, rgb(255 176 96 / .78) 0%, rgb(255 190 120 / .42) 42%, rgb(226 190 150 / .2) 72%, rgb(200 170 140 / .16) 100%),
+      radial-gradient(120% 90% at 66% 46%, transparent 48%, rgb(96 60 30 / .28) 100%);
+    opacity: clamp(0, (var(--v-p, 0) - .5) / .35, 1); }
+  .hero__wash { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: linear-gradient(to right, var(--hero-wash) 0%, transparent 46%); }
+  .hero__copy, .hero__note, .shift, .clock { color: var(--hero-ink); }
+  .hero__copy .v-lede, .hero__label, .shift .v-label, .shift__cta span, .shift__desc, .clock__time i, .clock__lbl { color: color-mix(in oklab, var(--hero-ink) 78%, transparent); }
+  .hero__copy { bottom: clamp(7rem, 18vh, 12rem); max-width: min(44rem, 86vw); }
+  .hero__label { display: block; margin-bottom: var(--v-4); }
+  .hero__copy .v-display { font-size: clamp(2.2rem, 1.2rem + 2.6vw, 3.5rem); line-height: 1.02; }
+  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 42ch; }
+  .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  .hero__tel { text-decoration: none; color: inherit; font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .35em; }
+  .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+  .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(5rem, 14vh, 9rem); text-align: right; display: grid; gap: .3em; font-size: var(--v-t-sm); }
+  .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -.01em; }
+
+  /* расписание «Сегодня в кабинете» встаёт на место оффера */
+  .shift { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(7rem, 18vh, 12rem); max-width: min(40rem, 86vw); display: grid; gap: var(--v-4); }
+  .shift .v-display--md { font-size: clamp(1.6rem, 1.1rem + 1.6vw, 2.5rem); }
+  .shift__list { display: grid; margin-top: var(--v-2); }
+  .shift__win { --on: clamp(0, min((var(--v-p, 0) - var(--a)) * 10 + 1, (var(--b) - var(--v-p, 0)) * 10 + 1), 1);
+    display: grid; grid-template-columns: 5.5rem 1fr auto; gap: .15em var(--v-4); align-items: baseline; padding: var(--v-3) var(--v-3); margin: 0 calc(-1 * var(--v-3)); border-top: 1px solid var(--hero-hair);
+    border-radius: var(--v-radius); background: color-mix(in oklab, var(--hero-card) calc(var(--on) * 100%), transparent);
+    box-shadow: 0 8px 22px rgb(var(--v-shadow-color) / calc(var(--on) * .12)); }
+  .shift__win:last-child { border-bottom: 1px solid var(--hero-hair); }
+  .shift__when { grid-column: 1; grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-sm); display: flex; align-items: center; gap: .5em; opacity: calc(.55 + .45 * var(--on)); }
+  .shift__when i { width: .55em; height: .55em; border-radius: 50%; background: var(--v-accent); transform: scale(calc(.3 + .7 * var(--on))); opacity: var(--on); }
+  .shift__win b { grid-column: 2; grid-row: 1; font-weight: 600; opacity: calc(.7 + .3 * var(--on)); }
+  .shift__desc { grid-column: 2; grid-row: 2; font-size: var(--v-t-sm); }
+  .shift__win em { grid-column: 3; grid-row: 1 / span 2; font-style: normal; font-weight: 600; font-size: var(--v-t-sm); white-space: nowrap; align-self: start; }
+  .shift__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-3) var(--v-5); margin-top: var(--v-2); }
+  .shift__cta span { font-size: var(--v-t-sm); max-width: 30ch; text-wrap: pretty; }
+
+  /* часы и шкала дня внизу сцены */
+  .clock { position: absolute; z-index: 3; left: var(--v-gutter); right: var(--v-gutter); bottom: clamp(1.5rem, 4vh, 3rem); display: grid; grid-template-columns: auto 1fr; align-items: center; gap: var(--v-4); font-size: var(--v-t-sm); }
+  .clock__time { display: inline-flex; align-items: baseline; gap: .5em; padding: .45em .8em; border-radius: 999px; background: var(--hero-pill); box-shadow: 0 0 0 1px var(--hero-hair); }
+  .clock__time b { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-base); font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+  .clock__time i { font-style: normal; }
+  .clock__rule { position: relative; height: 1.4rem; }
+  .clock__rule::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--hero-hair); }
+  .clock__ticks { position: absolute; inset: 0; display: flex; justify-content: space-between; }
+  .clock__ticks i { width: 1px; height: 100%; background: var(--hero-hair); transform: scaleY(.45); }
+  .clock__ticks i:first-child, .clock__ticks i:last-child { transform: none; }
+  .clock__mark { position: absolute; top: 50%; left: calc(var(--v-p, 0) * 100%); width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; background: var(--v-accent); box-shadow: 0 0 0 3px var(--hero-pill); text-decoration: none; }
+  .clock__fill { position: absolute; left: 0; top: 50%; height: 1px; width: calc(var(--v-p, 0) * 100%); background: var(--v-accent); }
+  .clock__lbl { position: absolute; top: 100%; margin-top: .2em; font-size: var(--v-t-xs); font-variant-numeric: tabular-nums; }
+  .clock__lbl--close { right: 0; }
+  @media (max-width: 860px) {
+    .hero__photo { top: auto; height: 46svh; --hx: 50%; --hy: 50%; }
+    .hero__wash { display: none; }
+    .v-page .hero__copy { top: 5rem; bottom: auto; max-width: none; }
+    .hero__copy .v-display { font-size: clamp(1.6rem, 1.1rem + 2.6vw, 2rem); }
+    .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-4); max-width: none; }
+    .hero__label { margin-bottom: var(--v-3); }
+    .demo-for { margin-bottom: var(--v-3); }
+    .hero__cta { margin-top: var(--v-5); gap: var(--v-2) var(--v-5); }
+    .hero__note { display: none; }
+    .shift { top: 4.6rem; bottom: auto; right: var(--v-gutter); max-width: none; gap: var(--v-2); }
+    .shift .v-display--md { font-size: var(--v-t-lg); }
+    .shift__list { margin-top: 0; }
+    .shift__win { grid-template-columns: 4rem 1fr auto; padding: var(--v-2) var(--v-2); margin: 0 calc(-1 * var(--v-2)); }
+    .shift__desc { display: none; }
+    .shift__cta { margin-top: var(--v-2); gap: var(--v-2) var(--v-4); }
+    .shift__cta span { display: none; }
+    .clock { bottom: 1.25rem; grid-template-columns: auto 1fr; gap: var(--v-3); }
+    .clock__rule { height: 1.1rem; }
+    .clock__lbl { display: none; }
+  }
+  @media (max-width: 600px) and (max-height: 700px) { .hero__photo { height: 40svh; } .hero__copy .v-lede { display: none; } }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="bar">
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>{{имя}} · косметолог</a>
+    <nav class="bar__right" aria-label="Быстрые ссылки">
+      <a class="bar__tel" href="tel:{{телефон}}">{{телефон}}</a>
+      <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1 · УЗНАВАНИЕ и ОБЕЩАНИЕ: кабинет косметолога проходит день, оффер сменяется расписанием -->
+    <section id="top" data-v-act="pin" data-v-span="3" data-v-drift="#f4efe6" aria-label="Косметолог: запись на ближайшие дни">
+      <div data-v-stage class="hero">
+        <div class="hero__photo">
+          <div class="v-layer hero__stack" data-v-parallax="-0.25">
+            <picture>
+              <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
+              <img class="hero__img" src="assets/hero.webp" alt="" width="1920" height="1080" fetchpriority="high">
+            </picture>
+          </div>
+          <div class="hero__light hero__light--morning" aria-hidden="true"></div>
+          <div class="hero__light hero__light--eve" aria-hidden="true"></div>
+          <div class="hero__wash" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero__note" data-v-cue="0 1 0 0" data-v-rise="0">
+          <span class="v-label">Работаем по записи</span>
+          <span class="v-nums">{{часы}}</span>
+        </div>
+
+        <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.3 0 0.08">
+          <span class="demo-for">Демо для <b>Dlyamina</b> · по заказу «Сайт для косметолога»</span>
+          <span class="v-label hero__label">Косметология · уход за кожей лица</span>
+          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Косметолог в {{город}}: цена названа до записи</h1>
+          <p class="v-lede">Чистка, пилинги и уход – с окном на этой неделе, а не через две. Цена по прайсу – та же при оплате, без доплат в кабинете.</p>
+          <div class="hero__cta">
+            <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
+            <a class="hero__tel" href="tel:{{телефон}}">или позвоните <b>{{телефон}}</b></a>
+          </div>
+        </div>
+
+        <div class="shift" data-v-cue="0.3 1 0.08 0">
+          <div>
+            <span class="v-label">Сегодня в кабинете</span>
+            <h2 class="v-display v-display--md">Утро, день или вечер – у каждого окна своя процедура</h2>
+          </div>
+          <ol class="shift__list">
+            <li class="shift__win" style="--a: 0; --b: .34">
+              <span class="shift__when"><i aria-hidden="true"></i>Утро</span>
+              <b>Экспресс-уход до работы</b>
+              <span class="shift__desc">45 минут: пришли к открытию, вышли свежей</span>
+              <em class="v-nums">{{цена}}&nbsp;₽</em>
+            </li>
+            <li class="shift__win" style="--a: .33; --b: .67">
+              <span class="shift__when"><i aria-hidden="true"></i>День</span>
+              <b>Чистка лица, пока никто не ждёт</b>
+              <span class="shift__desc">90 минут: самое спокойное время, кабинет только ваш</span>
+              <em class="v-nums">от {{цена}}&nbsp;₽</em>
+            </li>
+            <li class="shift__win" style="--a: .66; --b: 1">
+              <span class="shift__when"><i aria-hidden="true"></i>Вечер</span>
+              <b>Уход после работы</b>
+              <span class="shift__desc">60 минут, последняя запись – за час до закрытия</span>
+              <em class="v-nums">{{цена}}&nbsp;₽</em>
+            </li>
+          </ol>
+          <div class="shift__cta">
+            <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
+            <span>Напишите, какая процедура и в какое окно – ответим ближайшим свободным.</span>
+          </div>
+        </div>
+
+        <div class="clock" aria-hidden="true" data-open="9" data-close="21">
+          <span class="clock__time"><b data-clock>09:00</b><i data-daypart>утро</i></span>
+          <div class="clock__rule">
+            <div class="clock__ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="clock__fill"></span>
+            <s class="clock__mark"></s>
+            <span class="clock__lbl" data-open-label>09:00</span>
+            <span class="clock__lbl clock__lbl--close" data-close-label>21:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  if (window.matchMedia('(max-width: 860px)').matches) {
+    document.getElementById('top').setAttribute('data-v-span', '2.6');
+  }
+  Vibe.mount(document.querySelector('.v-page'));
+
+  (function () {
+    var bar = document.querySelector('.bar'), on = null;
+    function tick() { var s = window.scrollY > 40; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', tick, { passive: true }); tick();
+  })();
+
+  (function () {
+    var act = document.getElementById('top'), clock = act.querySelector('.clock');
+    var out = clock.querySelector('[data-clock]'), part = clock.querySelector('[data-daypart]');
+    var open = parseFloat(clock.getAttribute('data-open')) || 9, close = parseFloat(clock.getAttribute('data-close')) || 21;
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    var hm = function (h) { var m = Math.round(h * 4) * 15; return pad(Math.floor(m / 60)) + ':' + pad(m % 60); };
+    clock.querySelector('[data-open-label]').textContent = hm(open);
+    clock.querySelector('[data-close-label]').textContent = hm(close);
+    var last = '', live = false;
+    function tick() {
+      var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+      var t = hm(open + (close - open) * p), d = p < 0.33 ? 'утро' : p < 0.66 ? 'день' : 'вечер';
+      if (t + d !== last) { last = t + d; out.textContent = t; part.textContent = d; }
+      if (live) requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
+    tick();
+  })();
+</script>
+</body>
+</html>
