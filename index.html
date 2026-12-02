@@ -119,9 +119,9 @@
   /* расписание «Сегодня в кабинете» встаёт на место оффера */
   .shift { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(7rem, 18vh, 12rem); max-width: min(40rem, 86vw); display: grid; gap: var(--v-4); }
   .shift .v-display--md { font-size: clamp(1.6rem, 1.1rem + 1.6vw, 2.5rem); }
-  .shift__list { display: grid; margin-top: var(--v-2); }
+  .shift__list { display: grid; margin-top: var(--v-2); padding: 0; list-style: none; }
   .shift__win { --on: clamp(0, min((var(--v-p, 0) - var(--a)) * 10 + 1, (var(--b) - var(--v-p, 0)) * 10 + 1), 1);
-    display: grid; grid-template-columns: 5.5rem 1fr auto; gap: .15em var(--v-4); align-items: baseline; padding: var(--v-3) var(--v-3); margin: 0 calc(-1 * var(--v-3)); border-top: 1px solid var(--hero-hair);
+    display: grid; grid-template-columns: 5.5rem 1fr auto; gap: .15em var(--v-4); align-items: baseline; padding: var(--v-3) var(--v-3); margin: 0; border-top: 1px solid var(--hero-hair);
     border-radius: var(--v-radius); background: color-mix(in oklab, var(--hero-card) calc(var(--on) * 100%), transparent);
     box-shadow: 0 8px 22px rgb(var(--v-shadow-color) / calc(var(--on) * .12)); }
   .shift__win:last-child { border-bottom: 1px solid var(--hero-hair); }
@@ -160,7 +160,7 @@
     .shift { top: 4.6rem; bottom: auto; right: var(--v-gutter); max-width: none; gap: var(--v-4); }
     .shift .v-display--md { font-size: var(--v-t-lg); }
     .shift__list { margin-top: var(--v-1); }
-    .shift__win { grid-template-columns: 4rem 1fr auto; padding: var(--v-2) var(--v-2); margin: 0 calc(-1 * var(--v-2)); }
+    .shift__win { grid-template-columns: 4rem 1fr auto; padding: var(--v-2) var(--v-2); margin: 0; }
     .shift__desc { display: none; }
     .shift__cta { margin-top: var(--v-4); gap: var(--v-2) var(--v-4); }
     .shift__cta span { display: none; }
