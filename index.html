@@ -80,6 +80,11 @@
     .bar__right { gap: var(--v-2); }
   }
   @media (max-width: 860px) { .bar.is-scrolled { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); } }
+  @media (max-width: 430px) {
+    .bar__sub { display: none; }
+    .bar { gap: var(--v-2); }
+    .bar .v-btn { padding: 0 .8em; }
+  }
 
   /* ---- плашка «демо для заказчика» (только для показа, в Тильду не переносится) ---- */
   .demo-for { display: inline-flex; align-items: center; gap: .6em; margin-bottom: var(--v-4); padding: .5em .9em;
@@ -152,12 +157,12 @@
     .demo-for { margin-bottom: var(--v-3); }
     .hero__cta { margin-top: var(--v-5); gap: var(--v-2) var(--v-5); }
     .hero__note { display: none; }
-    .shift { top: 4.6rem; bottom: auto; right: var(--v-gutter); max-width: none; gap: var(--v-2); }
+    .shift { top: 4.6rem; bottom: auto; right: var(--v-gutter); max-width: none; gap: var(--v-4); }
     .shift .v-display--md { font-size: var(--v-t-lg); }
-    .shift__list { margin-top: 0; }
+    .shift__list { margin-top: var(--v-1); }
     .shift__win { grid-template-columns: 4rem 1fr auto; padding: var(--v-2) var(--v-2); margin: 0 calc(-1 * var(--v-2)); }
     .shift__desc { display: none; }
-    .shift__cta { margin-top: var(--v-2); gap: var(--v-2) var(--v-4); }
+    .shift__cta { margin-top: var(--v-4); gap: var(--v-2) var(--v-4); }
     .shift__cta span { display: none; }
     .clock { bottom: 1.25rem; grid-template-columns: auto 1fr; gap: var(--v-3); }
     .clock__rule { height: 1.1rem; }
@@ -171,7 +176,7 @@
   <span data-v-progress></span>
 
   <header class="bar">
-    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>{{имя}} · косметолог</a>
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>{{имя}}<span class="bar__sub">&nbsp;· косметолог</span></a>
     <nav class="bar__right" aria-label="Быстрые ссылки">
       <a class="bar__tel" href="tel:{{телефон}}">{{телефон}}</a>
       <a class="v-btn" href="{{ссылка-записи}}" target="_blank" rel="noopener">Записаться</a>
